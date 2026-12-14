@@ -6,7 +6,7 @@ int main()
 	scanf("%d",&a);
 	if(a<0)
 	{
-		printf("傻逼，负数没有阶乘");
+		printf("erro");
 	}
 	else
 	{
