@@ -4,8 +4,8 @@ typedef struct link
 	int data;
 	struct link*next; 
 } node;
-//ÅÐ¶ÏÁ´±íÊÇ·ñÓÐ»·£¨¿ìÂýÖ¸Õë£©->ÄÜÌ×È¦ÏàÓö->ÓÐ»· 
-void jude_loop(node*head)
+//åˆ¤æ–­é“¾è¡¨æ˜¯å¦æœ‰çŽ¯ï¼ˆå¿«æ…¢æŒ‡é’ˆï¼‰->èƒ½å¥—åœˆç›¸é‡->æœ‰çŽ¯ 
+int jude_loop(node*head)
 {
 	node*slow=head,*fast=head;
 	while(fast!=NULL&&fast->next!=NULL)
@@ -14,7 +14,7 @@ void jude_loop(node*head)
 		fast=fast->next->next;
 		if(slow==fast)
 		{
-			return 1;  //ÓÐ»··µ»Ø 1 
+			return 1;  //æœ‰çŽ¯è¿”å›ž 1 
 		}
 	}
 	return 0;
